@@ -7,7 +7,7 @@
   "license": "MIT",
   "node": "16.17.0",
   "dependencies": {
-    "playwright": "^1.25.1"
+    "playwright": "^1.55.1"
   },
   "scripts": {
     "test": "act workflow_dispatch -e payload.json",
